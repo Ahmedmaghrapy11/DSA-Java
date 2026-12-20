@@ -126,9 +126,91 @@ public static void main(String[] args) {
 //    }
 //    System.out.println(result);
 
-    LRUCache lruCache = new LRUCache(3);
-    lruCache.put(3, 1);
-    lruCache.put(7, 2);
-    lruCache.put(3, 1);
-    System.out.println(lruCache);
+//    LRUCache lruCache = new LRUCache(3);
+//    lruCache.put(3, 1);
+//    lruCache.put(7, 2);
+//    lruCache.put(3, 1);
+//    System.out.println(lruCache);
+
+//    int[] arr = {17,18,5,4,6,1};
+//    for (int i = 0; i < arr.length; i++) {
+//        if (i == arr.length - 1) {
+//            arr[i] = -1;
+//        }
+//        int max = arr[i];
+//        for (int j = i + 1; j < arr.length; j++) {
+//            max = Math.max(arr[j], max);
+//        }
+//        arr[i] = max;
+//    }
+
+//    String[] words = {"ahmad", "mohannad", "ammar", "mahmoud"};
+//    Map<String, List> groups = new HashMap<>();
+//    String key = "something";
+//    for (String w : words) {
+//        if (!groups.containsKey(key)) {
+//            groups.put(key, new ArrayList<>());
+//        }
+//        groups.get(key).add(w);
+//    Or
+//        groups.computeIfAbsent(key, k -> new ArrayList<>()).add(w);
+//    }
+//    System.out.println(groups);
+
+//    String[] strs = {"eat", "aet", "tea", "aet"};
+//    System.out.println(groupAnagrams(strs));
+
+//    Deque<Integer> stack = new ArrayDeque<>();
+//    stack.push(1);
+//    stack.push(2);
+//    stack.push(3);
+//
+//    System.out.println(stack.peek());
+//    System.out.println(stack.peekFirst());
+//    System.out.println(stack.peekLast());
+//    System.out.println(stack.pop());
+//    System.out.println(stack.pop());
+//    System.out.println(stack.pop());
+//    System.out.println(stack.isEmpty());
+
+//    Queue<Integer> queue = new ArrayDeque<>();
+//    queue.offer(1);
+//    queue.offer(2);
+//    queue.offer(3);
+//    queue.offer(4);
+//    System.out.println(queue);
+//    System.out.println(queue.peek());
+//    System.out.println(queue.poll());
+//    System.out.println(queue.poll());
+//    System.out.println(queue.poll());
+//    System.out.println(queue.size());
+//    boolean isValidParentheses;
+//    String s = "([]{}]";
+//    Deque<Character> stack = new ArrayDeque<>();
+//    for (int i = 0; i < s.length(); i++) {
+//        char c = s.charAt(i);
+//        if (c == '{' || c == '(' || c == '[') {
+//            stack.push(c);
+//        } else {
+//            if (stack.isEmpty()) isValidParentheses = false;
+//            char top = stack.pop();
+//            if (c == ')' && top != '(') isValidParentheses = false;
+//            if (c == '}' && top != '{') isValidParentheses = false;
+//            if (c == ']' && top != '[') isValidParentheses = false;
+//        }
+//    }
+//    isValidParentheses = stack.isEmpty();
+//    System.out.println(isValidParentheses);
+
 }
+
+//public static List<List<String>> groupAnagrams(String[] strs) {
+//    Map<String, List<String>> groups = new HashMap<>();
+//    for (String w : strs) {
+//        char[] cs = w.toCharArray();
+//        Arrays.sort(cs);
+//        String key = new String(cs);
+//        groups.computeIfAbsent(key, k -> new ArrayList<>()).add(w);
+//    }
+//    return new ArrayList<>(groups.values());
+//}
