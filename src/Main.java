@@ -1,6 +1,8 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 
+import java.util.PriorityQueue;
+
 public static void main(String[] args) {
 //    int[] arr = new int[5];
 //    int[] arr2 = {5, 2, 9};
@@ -202,6 +204,50 @@ public static void main(String[] args) {
 //    isValidParentheses = stack.isEmpty();
 //    System.out.println(isValidParentheses);
 
+//    int[] arr = {5,10,7};
+//    Arrays.sort(arr);
+//    System.out.println(Arrays.toString(arr));
+//    List<Integer> list = new ArrayList<>(List.of(5,2,1));
+//    list.sort(null);
+//    System.out.println(list);
+//    Collections.sort(list);
+//    String[] words = {"pear", "fig", "apple", "orange"};
+//    Arrays.sort(words);
+//    System.out.println(Arrays.toString(words));
+//    Arrays.sort(words, (x, y) -> x.length() - y.length());
+//    System.out.println(Arrays.toString(words));
+//    Arrays.sort(words, (x, y) -> y.length() - x.length());
+//    System.out.println(Arrays.toString(words));
+//    int[][] intervals = {{5,6},{1,3},{2,4}};
+//    Arrays.sort(intervals, (x, y) -> Integer.compare(x[0], y[0]));
+//    System.out.println(Arrays.deepToString(intervals));
+//    list.sort((x, y) -> y -x);
+//    list.sort(Collections.reverseOrder());
+//    System.out.println(list);
+//    Arrays.sort(words, Comparator.comparingInt(String::length).thenComparing(Comparator.reverseOrder()));
+//    System.out.println(Arrays.toString(words));
+
+    PriorityQueue<Integer> minHeap = new PriorityQueue<>();
+    minHeap.offer(5);
+    minHeap.offer(1);
+    minHeap.offer(3);
+    System.out.println(minHeap);
+    System.out.println(minHeap.peek());
+    System.out.println(minHeap.poll());
+    System.out.println(minHeap.poll());
+    System.out.println(minHeap.poll());
+    System.out.println(minHeap);
+
+    PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder());
+    PriorityQueue<int[]> pq = new PriorityQueue<>((x, y) -> Integer.compare(x[0], y[0]));
+
+//    Top Kth Largest
+    int[] nums = {5,2,4,6,7};
+    PriorityQueue<Integer> heap = new PriorityQueue<>();
+    for (int x : nums) {
+        heap.offer(x);
+        if (heap.size() > 5) heap.poll();
+    }
 }
 
 //public static List<List<String>> groupAnagrams(String[] strs) {
